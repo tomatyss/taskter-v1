@@ -5,7 +5,7 @@ psycopg2-binary==2.9.10
 python-dotenv==1.1.1
 requests==2.32.4
 openai==1.93.1
-anthropic==0.57.1
+anthropic==0.67.0
 google-genai==1.25.0
 celery==5.5.3
 redis==6.2.0
